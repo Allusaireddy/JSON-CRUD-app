@@ -1,0 +1,37 @@
+{
+  "students": [
+    {
+      "name": "Sree Kumar",
+      "age": 26,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Bob",
+      "age": 22
+    },
+    {
+      "id": "3",
+      "name": "Charlie",
+      "age": 24
+    },
+    {
+      "id": "8cd4",
+      "name": "Sai Reddy",
+      "age": 23
+    }
+  ],
+  "courses": [
+    {
+      "id": "101",
+      "title": "Mathematics",
+      "instructor": "Dr.Smith"
+    },
+    {
+      "id": "102",
+      "title": "Physics",
+      "instructor": "Dr.Johnson"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
